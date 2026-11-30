@@ -36,7 +36,4 @@ I'm a 2nd-year B.Tech Computer Science & Engineering student (4th Sem) at Darsha
 
 
 
----
-[![](https://komarev.com/ghpvc/?username=Sadik-Mathakiya&icon=0&color=0)](https://visitcount.itsvg.in)
-
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
