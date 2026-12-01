@@ -1,4 +1,3 @@
-
 # Hi, I'm Sadik Mathakiya 👋
 
 I'm a 2nd-year B.Tech Computer Science & Engineering student (4th Sem) at Darshan University. I focus on building responsive, user-friendly frontend web applications and writing clean, efficient code in C, Java, and SQL.
@@ -24,22 +23,21 @@ I'm a 2nd-year B.Tech Computer Science & Engineering student (4th Sem) at Darsha
 
 ### 🚀 Featured Projects
 
-* **🎬 Movie Explorer Web App (`FEWT-REACT-PROJECT`)**  
+- **🎬 Movie Explorer Web App (`FEWT-REACT-PROJECT`)**  
   A responsive multi-page movie discovery platform featuring real-time search, trending lists, and detailed movie views powered by the TMDB API.  
   **Tech:** ReactJS, CSS3, REST API | [View Code](https://github.com/Sadik-Mathakiya/FEWT-REACT-PROJECT)
 
-* **🇮🇳 Incredible India Tourism Portal (`Incredible-India`)**  
+- **🇮🇳 Incredible India Tourism Portal (`Incredible-India`)**  
   A multi-page static tourism website showcasing Indian heritage, destinations, and travel guides with clean layout structure.  
   **Tech:** HTML5, CSS3 | [View Code](https://github.com/Sadik-Mathakiya/Incredible-India)
 
-* **🧠 DSA & LeetCode Solutions (`LeetCode-Problems`)**  
+- **🧠 DSA & LeetCode Solutions (`LeetCode-Problems`)**  
   Structured solutions to core Data Structures and Algorithms problems focusing on time and space complexity optimization.  
   **Tech:** C, Java | [View Code](https://github.com/Sadik-Mathakiya/LeetCode-Problems)
 
 ---
 
 ### 📊 GitHub Stats
-![Sadik's GitHub stats](https://github-readme-stats.vercel.app/api?username=Sadik-Mathakiya&show_icons=true&theme=tokyonight)
+![Sadik's GitHub stats](https://github-readme-stats-fast.vercel.app/api?username=Sadik-Mathakiya&show_icons=true&theme=tokyonight)
 ![GitHub Streak](https://streak-stats.demolab.com?user=Sadik-Mathakiya&theme=tokyonight)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Sadik-Mathakiya&layout=compact&theme=tokyonight)
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+![Top Langs](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Sadik-Mathakiya&layout=compact&theme=tokyonight)
